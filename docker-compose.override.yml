@@ -1,0 +1,6 @@
+services:
+  api:
+    ports: !override
+      - "127.0.0.1:8001:8000"
+    environment:
+      WEBHOOK_SECRET: "whsec_aiopen_r2_test"
